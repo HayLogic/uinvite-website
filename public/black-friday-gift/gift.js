@@ -1,3 +1,21 @@
+const countdown = document.querySelector("#countdown-value");
+const deadline = Date.parse(document.querySelector("#promotion-deadline").dateTime);
+
+function updateCountdown() {
+  const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  const days = Math.floor(remaining / 86400);
+  const hours = Math.floor(remaining / 3600) % 24;
+  const minutes = Math.floor(remaining / 60) % 60;
+  const seconds = remaining % 60;
+  countdown.textContent = remaining
+    ? `${days} օր · ${hours} ժ · ${minutes} ր · ${seconds} վ`
+    : "Հետհաշվարկն ավարտվել է։";
+  countdown.hidden = false;
+  if (remaining) window.setTimeout(updateCountdown, 1000);
+}
+
+updateCountdown();
+
 const discounts = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50];
 const tokenKey = "uinvite-black-friday-gift-token";
 const storageKey = "uinvite-black-friday-gift";
