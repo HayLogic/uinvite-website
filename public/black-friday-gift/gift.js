@@ -1,51 +1,129 @@
 const discounts = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50];
+const tokenKey = "uinvite-black-friday-gift-token";
 const storageKey = "uinvite-black-friday-gift";
-const group = document.querySelector(".boxes");
-const boxes = Array.from(group.querySelectorAll(".box"));
+const boxes = document.querySelector(".boxes");
+const buttons = [...boxes.querySelectorAll(".box")];
 const result = document.querySelector(".result");
+const title = document.querySelector("#prize-title");
+const hint = document.querySelector("#hint");
+let selection;
 
 function readSelection() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey));
-    if (
-      saved &&
-      Number.isInteger(saved.box) &&
-      boxes[saved.box] &&
-      discounts.includes(saved.discount)
-    ) {
-      return saved;
-    }
-  } catch {
-    // The gift still works when browser storage is unavailable.
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (!Number.isInteger(saved?.box) || !buttons[saved.box] || !discounts.includes(saved.discount)) {
+    return null;
   }
-  return null;
+  return saved;
 }
 
-function reveal({ box, discount }) {
-  group.dataset.picked = "";
-  boxes[box].classList.add("is-open");
-  for (const button of boxes) button.disabled = true;
-  result.textContent = `Քո զեղչը՝ ${discount}%`;
+function reveal(saved, focusResult) {
+  selection = saved;
+  boxes.dataset.picked = "";
+  for (const [index, button] of buttons.entries()) {
+    button.disabled = true;
+    button.classList.toggle("is-open", index === saved.box);
+  }
+
+  const code = saved.code ?? `BF-${saved.discount}`;
+  const number = saved.number ? `№${saved.number}` : "";
+  const reference = [number, code].filter(Boolean).join(" — ");
+  title.textContent = `Լրացուցիչ −${saved.discount}% զեղչ`;
+  document.querySelector("#terms").textContent = "Ուղարկիր նվերիդ տվյալները՝ զեղչը հաստատելու համար։";
+  document.querySelector("#prize-code").textContent = reference;
+  const message = `Բարև Ձեզ։ Սև ուրբաթի նվեր՝ ${reference}։ Զեղչը՝ ${saved.discount}%։`;
+  document.querySelector("#send").href = `https://wa.me/37477198238?text=${encodeURIComponent(message)}`;
+  document.querySelector("#claim-error").hidden = true;
+  result.hidden = false;
+  hint.hidden = true;
+  if (focusResult) title.focus();
 }
 
-let selection = readSelection();
-if (selection) {
-  reveal(selection);
-} else {
-  boxes.forEach((button, box) => {
-    button.disabled = false;
-    button.addEventListener("click", () => {
-      if (selection) return;
-      selection = readSelection() ?? {
-        box,
-        discount: discounts[Math.floor(Math.random() * discounts.length)],
-      };
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(selection));
-      } catch {
-        // Keep the selection for the current page even without storage.
-      }
-      reveal(selection);
-    });
+function showStorageError() {
+  for (const button of buttons) button.disabled = true;
+  hint.hidden = true;
+  document.querySelector("#storage-error").hidden = false;
+}
+
+async function pick(box) {
+  const saved = readSelection();
+  if (saved) {
+    reveal(saved, true);
+    return;
+  }
+
+  let token = localStorage.getItem(tokenKey);
+  if (!token || !/^[a-f0-9]{32}$/.test(token)) {
+    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    token = Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+    localStorage.setItem(tokenKey, token);
+  }
+
+  const response = await fetch("/black-friday-gift/claim.php", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ token, box }),
   });
+  if (!response.ok) throw new Error("Gift service unavailable");
+  const prize = await response.json();
+  if (!Number.isInteger(prize?.box) || !buttons[prize.box] ||
+      !discounts.includes(prize.discount) || !Number.isInteger(prize.number) || prize.number < 101 ||
+      !/^BF-[A-F0-9]{16}$/.test(prize.code)) {
+    throw new Error("Invalid gift result");
+  }
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(prize));
+  } finally {
+    reveal(prize, true);
+  }
 }
+
+try {
+  const saved = readSelection();
+  if (saved) {
+    reveal(saved, false);
+  } else {
+    hint.hidden = false;
+    buttons.forEach((button, box) => {
+      button.disabled = false;
+      button.addEventListener("click", async () => {
+        if (selection) return;
+        for (const choice of buttons) choice.disabled = true;
+        try {
+          if (navigator.locks) {
+            await navigator.locks.request(storageKey, () => pick(box));
+          } else {
+            await pick(box);
+          }
+        } catch {
+          if (!selection) {
+            document.querySelector("#claim-error").hidden = false;
+            for (const choice of buttons) choice.disabled = false;
+          }
+        }
+      });
+    });
+  }
+
+  window.addEventListener("storage", (event) => {
+    if (event.key !== storageKey || selection) return;
+    try {
+      const saved = readSelection();
+      if (saved) reveal(saved, false);
+    } catch {
+      showStorageError();
+    }
+  });
+} catch {
+  showStorageError();
+}
+
+document.querySelector("#copy").addEventListener("click", async () => {
+  const status = document.querySelector("#copy-status");
+  const code = document.querySelector("#prize-code").textContent;
+  try {
+    await navigator.clipboard.writeText(code);
+    status.textContent = "Կոդը պատճենված է։";
+  } catch {
+    status.textContent = "Չհաջողվեց պատճենել։ Նշիր կոդը և պատճենիր այն ձեռքով։";
+  }
+});

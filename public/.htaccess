@@ -23,6 +23,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^templates/([0-9]{3})/?$ templates/$1.html [L]
   RewriteRule ^templates/?$ templates/index.html [L]
   RewriteRule ^corporate/?$ corporate/index.html [L]
+  RewriteRule ^black-friday-gift/results\.php(?:/.*)?$ - [R=404,L]
   RewriteRule ^black-friday-gift/?$ black-friday-gift/index.html [L]
 
   # Existing customer files, directories and symlinks keep normal Apache handling.

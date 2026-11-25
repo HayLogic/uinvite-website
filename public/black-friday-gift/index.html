@@ -3,16 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#100d16" />
+    <meta name="theme-color" content="#0b0b0f" />
     <title>Սև ուրբաթի նվեր | uInvite</title>
     <link rel="stylesheet" href="/black-friday-gift/gift.css" />
     <script src="/black-friday-gift/gift.js" defer></script>
   </head>
   <body>
     <main class="gift-card">
-      <a class="brand" href="/">uInvite</a>
-      <h1>Սև ուրբաթի նվեր</h1>
-      <p class="instructions">Ընտրիր երեք տուփերից մեկը և բացահայտիր քո 5–50% զեղչը։</p>
+      <a class="brand" href="/">Սև ուրբաթ · uInvite</a>
+      <h1>Բացիր Սև ուրբաթի նվերը</h1>
+      <p class="instructions" id="storage-error" role="status" hidden>
+        Նվերը բացելու համար միացրու բրաուզերի տեղական պահպանումը և թարմացրու էջը։
+      </p>
+      <p class="instructions" id="hint" hidden>
+        Ընտրիր երեք տուփերից մեկը և բացահայտիր քո 5–50% զեղչը։
+      </p>
 
       <div class="boxes" role="group" aria-label="Նվերի տուփեր">
         <button class="box" type="button" aria-label="Բացել առաջին տուփը" disabled>
@@ -26,7 +31,20 @@
         </button>
       </div>
 
-      <p class="result" role="status" aria-atomic="true"></p>
+      <p class="instructions" id="claim-error" role="status" hidden>
+        Չհաջողվեց բացել նվերը։ Կրկին փորձիր։
+      </p>
+
+      <section class="result" aria-labelledby="prize-title" hidden>
+        <h2 id="prize-title" tabindex="-1"></h2>
+        <p id="terms"></p>
+        <div class="code">
+          <code id="prize-code"></code>
+          <button id="copy" type="button">Պատճենել</button>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <a id="send" class="cta" target="_blank" rel="noopener">Ուղարկել կոդը WhatsApp-ով</a>
+      </section>
       <noscript><p>Տուփն ընտրելու համար միացրու JavaScript-ը։</p></noscript>
     </main>
   </body>

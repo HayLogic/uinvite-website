@@ -2,7 +2,7 @@
   color-scheme: dark;
   font-family: "Noto Sans Armenian", system-ui, sans-serif;
   color: #fff7e9;
-  background: #100d16;
+  background: #0b0b0f;
 }
 
 * {
@@ -15,7 +15,7 @@ body {
   place-items: center;
   margin: 0;
   padding: clamp(12px, 4vw, 40px);
-  background: radial-gradient(ellipse at 50% 0%, #372333, transparent 65%), #100d16;
+  background: radial-gradient(ellipse at 50% 0%, #34291a, transparent 65%), #0b0b0f;
 }
 
 .gift-card {
@@ -24,7 +24,7 @@ body {
   border: 1px solid #775938;
   border-radius: 28px;
   text-align: center;
-  background: radial-gradient(ellipse at 50% 0%, #36252e, transparent 70%), #18131e;
+  background: radial-gradient(ellipse at 50% 0%, #2a2214, transparent 70%), #15151c;
   box-shadow: 0 24px 80px #09070db3;
 }
 
@@ -56,8 +56,8 @@ h1 {
 }
 
 .box {
-  --wrap: #84445e;
-  --shade: #4d2138;
+  --wrap: #333342;
+  --shade: #1b1b25;
   --gold: #f0c679;
   display: grid;
   align-items: end;
@@ -76,11 +76,6 @@ h1 {
 .box:nth-child(2) {
   --wrap: #a64249;
   --shade: #61222d;
-}
-
-.box:nth-child(3) {
-  --wrap: #514778;
-  --shade: #302741;
 }
 
 .box:hover:not(:disabled) {
@@ -152,14 +147,69 @@ h1 {
   transform: translate(-9%, -115%) rotate(-15deg);
 }
 
-.result {
-  display: grid;
-  place-items: center;
-  min-height: 2.8em;
-  margin: 22px 0 0;
+[hidden] {
+  display: none !important;
+}
+
+.instructions a {
   color: #ffe0a2;
-  font-size: clamp(1.2rem, 4vw, 2rem);
-  font-weight: 800;
+}
+
+.result {
+  margin: 28px auto 0;
+  padding: clamp(14px, 4vw, 26px);
+  border-radius: 18px;
+  border: 1px solid #775938;
+  background: #e8c46a12;
+}
+
+.result h2 {
+  margin: 0;
+  color: #ffe0a2;
+  font-size: clamp(1.2rem, 4vw, 1.75rem);
+}
+
+.result p {
+  color: #dbcdd4;
+  line-height: 1.6;
+}
+
+.code {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 10px 12px;
+  border: 1px dashed #e8c46a;
+  border-radius: 12px;
+  background: #0b0b0f;
+  overflow-wrap: anywhere;
+}
+
+.code button,
+.cta {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #e8c46a;
+  color: #1a1408;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#copy-status:empty {
+  margin: 0;
+}
+
+.cta {
+  margin-top: 14px;
 }
 
 @media (prefers-reduced-motion: reduce) {
