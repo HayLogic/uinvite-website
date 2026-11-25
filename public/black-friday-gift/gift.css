@@ -1,8 +1,8 @@
 :root {
   color-scheme: dark;
   font-family: "Noto Sans Armenian", system-ui, sans-serif;
-  color: #fff7e9;
-  background: #0b0b0f;
+  color: #f8fbff;
+  background: #0d1015;
 }
 
 * {
@@ -15,24 +15,30 @@ body {
   place-items: center;
   margin: 0;
   padding: clamp(12px, 4vw, 40px);
-  background: radial-gradient(ellipse at 50% 0%, #34291a, transparent 65%), #0b0b0f;
+  background: radial-gradient(ellipse at 50% 0%, #152b44, transparent 65%), #0d1015;
 }
 
 .gift-card {
   width: min(100%, 760px);
   padding: clamp(20px, 6vw, 62px);
-  border: 1px solid #775938;
+  border: 1px solid #2a4662;
   border-radius: 28px;
   text-align: center;
-  background: radial-gradient(ellipse at 50% 0%, #2a2214, transparent 70%), #15151c;
-  box-shadow: 0 24px 80px #09070db3;
+  background: radial-gradient(ellipse at 50% 0%, #16283d, transparent 70%), #11151d;
+  box-shadow: 0 24px 80px #050a11b3;
 }
 
 .brand {
-  color: #f1ca80;
-  font-size: 1.1rem;
-  font-weight: 800;
-  text-decoration: none;
+  display: inline-flex;
+  padding: 7px 11px;
+  border-radius: 12px;
+  background: #f8fbff;
+}
+
+.brand img {
+  display: block;
+  width: clamp(42px, 9vw, 60px);
+  height: auto;
 }
 
 h1 {
@@ -43,7 +49,7 @@ h1 {
 
 .instructions {
   margin: 0;
-  color: #dbcdd4;
+  color: #d5e3ef;
   line-height: 1.6;
 }
 
@@ -56,9 +62,10 @@ h1 {
 }
 
 .box {
-  --wrap: #333342;
-  --shade: #1b1b25;
-  --gold: #f0c679;
+  --wrap: #59a5e2;
+  --shade: #2466a4;
+  --gold: #ffca45;
+  position: relative;
   display: grid;
   align-items: end;
   padding: 0 6%;
@@ -74,8 +81,8 @@ h1 {
 }
 
 .box:nth-child(2) {
-  --wrap: #a64249;
-  --shade: #61222d;
+  --wrap: #ffffff;
+  --shade: #c7d9e8;
 }
 
 .box:hover:not(:disabled) {
@@ -84,7 +91,7 @@ h1 {
 
 .box:focus-visible,
 .brand:focus-visible {
-  outline: 2px solid #ffe0a2;
+  outline: 2px solid #ffca45;
   outline-offset: 5px;
 }
 
@@ -93,7 +100,19 @@ h1 {
 }
 
 .boxes[data-picked] .box:not(.is-open) {
-  opacity: 0.45;
+  opacity: 0.65;
+}
+
+.box-discount {
+  position: absolute;
+  inset: auto 0 18%;
+  justify-self: center;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: #0d1015;
+  color: #f8fbff;
+  font-size: clamp(0.8rem, 3vw, 1.1rem);
+  font-weight: 800;
 }
 
 .present,
@@ -152,25 +171,25 @@ h1 {
 }
 
 .instructions a {
-  color: #ffe0a2;
+  color: #ffca45;
 }
 
 .result {
   margin: 28px auto 0;
   padding: clamp(14px, 4vw, 26px);
   border-radius: 18px;
-  border: 1px solid #775938;
-  background: #e8c46a12;
+  border: 1px solid #2a4662;
+  background: #62b8f018;
 }
 
 .result h2 {
   margin: 0;
-  color: #ffe0a2;
+  color: #ffca45;
   font-size: clamp(1.2rem, 4vw, 1.75rem);
 }
 
 .result p {
-  color: #dbcdd4;
+  color: #d5e3ef;
   line-height: 1.6;
 }
 
@@ -184,9 +203,9 @@ h1 {
   max-width: 100%;
   margin: 0 auto;
   padding: 10px 12px;
-  border: 1px dashed #e8c46a;
+  border: 1px dashed #72c8f5;
   border-radius: 12px;
-  background: #0b0b0f;
+  background: #0d1015;
   overflow-wrap: anywhere;
 }
 
@@ -196,8 +215,8 @@ h1 {
   padding: 10px 14px;
   border: 0;
   border-radius: 9px;
-  background: #e8c46a;
-  color: #1a1408;
+  background: #72c8f5;
+  color: #0c1c2a;
   font: inherit;
   font-weight: 700;
   text-decoration: none;

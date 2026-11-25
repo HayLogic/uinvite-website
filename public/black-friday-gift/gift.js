@@ -21,13 +21,23 @@ function reveal(saved, focusResult) {
   boxes.dataset.picked = "";
   for (const [index, button] of buttons.entries()) {
     button.disabled = true;
-    button.classList.toggle("is-open", index === saved.box);
+    const isOpen = index === saved.box;
+    button.classList.toggle("is-open", isOpen);
+
+    const label = button.querySelector(".box-discount");
+    const otherDiscount = saved.boxDiscounts?.[index];
+    if (!isOpen && discounts.includes(otherDiscount)) {
+      const text = `-${otherDiscount}%`;
+      label.textContent = text;
+      label.hidden = false;
+      button.setAttribute("aria-label", `Չընտրված տուփ ${index + 1}, ${text}`);
+    }
   }
 
   const code = saved.code ?? `BF-${saved.discount}`;
   const number = saved.number ? `№${saved.number}` : "";
   const reference = [number, code].filter(Boolean).join(" — ");
-  title.textContent = `Լրացուցիչ −${saved.discount}% զեղչ`;
+  title.textContent = `Շնորհավորում ենք։ Սև ուրբաթի շրջանակներում դուք ստանում եք -${saved.discount}% զեղչ։`;
   document.querySelector("#terms").textContent = "Ուղարկիր նվերիդ տվյալները՝ զեղչը հաստատելու համար։";
   document.querySelector("#prize-code").textContent = reference;
   const message = `Բարև Ձեզ։ Սև ուրբաթի նվեր՝ ${reference}։ Զեղչը՝ ${saved.discount}%։`;

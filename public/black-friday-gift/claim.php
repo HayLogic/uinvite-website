@@ -53,9 +53,20 @@ function claim(): void
                 throw new RuntimeException('Gift counter unavailable.');
             }
             $number = 101 + count($files);
+            $discount = (random_int(1, 100) <= 80 ? random_int(1, 6) : random_int(7, 10)) * 5;
+            $remaining = array_values(array_diff(range(5, 50, 5), [$discount]));
+            $boxDiscounts = [];
+            for ($index = 0; $index < 3; $index++) {
+                if ($index === $box) {
+                    $boxDiscounts[] = $discount;
+                } else {
+                    $boxDiscounts[] = array_splice($remaining, random_int(0, count($remaining) - 1), 1)[0];
+                }
+            }
             $prize = [
                 'box' => $box,
-                'discount' => (random_int(1, 100) <= 80 ? random_int(1, 6) : random_int(7, 10)) * 5,
+                'discount' => $discount,
+                'boxDiscounts' => $boxDiscounts,
                 'number' => $number,
                 'code' => 'BF-' . strtoupper(bin2hex(random_bytes(8))),
                 'createdAt' => gmdate('c'),

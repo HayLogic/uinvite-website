@@ -3,14 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0b0b0f" />
+    <meta name="theme-color" content="#0d1015" />
     <title>Սև ուրբաթի նվեր | uInvite</title>
+    <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="stylesheet" href="/black-friday-gift/gift.css" />
     <script src="/black-friday-gift/gift.js" defer></script>
   </head>
   <body>
     <main class="gift-card">
-      <a class="brand" href="/">Սև ուրբաթ · uInvite</a>
+      <a class="brand" href="/">
+        <img src="/black-friday-gift/logo.png" alt="uInvite" width="416" height="470" />
+      </a>
       <h1>Բացիր Սև ուրբաթի նվերը</h1>
       <p class="instructions" id="storage-error" role="status" hidden>
         Նվերը բացելու համար միացրու բրաուզերի տեղական պահպանումը և թարմացրու էջը։
@@ -22,12 +25,15 @@
       <div class="boxes" role="group" aria-label="Նվերի տուփեր">
         <button class="box" type="button" aria-label="Բացել առաջին տուփը" disabled>
           <span class="present" aria-hidden="true"><span class="lid"></span></span>
+          <span class="box-discount" hidden></span>
         </button>
         <button class="box" type="button" aria-label="Բացել երկրորդ տուփը" disabled>
           <span class="present" aria-hidden="true"><span class="lid"></span></span>
+          <span class="box-discount" hidden></span>
         </button>
         <button class="box" type="button" aria-label="Բացել երրորդ տուփը" disabled>
           <span class="present" aria-hidden="true"><span class="lid"></span></span>
+          <span class="box-discount" hidden></span>
         </button>
       </div>
 
