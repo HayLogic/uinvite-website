@@ -5,6 +5,20 @@ const codes = Array.from({ length: 80 }, (_, i) => String(i + 1).padStart(3, "0"
   (code) => !["077", "078"].includes(code),
 );
 export default defineConfig({
+  plugins: [
+    {
+      name: "black-friday-gift-page",
+      configureServer(server) {
+        server.middlewares.use((request, _response, next) => {
+          request.url = request.url?.replace(
+            /^\/black-friday-gift\/?(?=\?|$)/,
+            "/black-friday-gift/index.html",
+          );
+          next();
+        });
+      },
+    },
+  ],
   tanstackStart: {
     spa: { enabled: false },
     prerender: {
