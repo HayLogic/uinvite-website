@@ -111,20 +111,8 @@
     <main id="invitation" hidden>
       <audio id="music" src="assets/music.mp3" preload="none" loop></audio>
       <button id="sound" type="button" aria-label="Միացնել երաժշտությունը">
-        <svg
-          viewBox="0 0 24 24"
-          width="24"
-          height="24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M3 9h4l5-4v14l-5-4H3Z" />
-          <path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14" />
-          <path class="off" d="m16 10 5 5m-5 0 5-5" />
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" fill="currentColor">
+          <path d="M11 7L27 4V22a5 4 0 1 1-2-3.2V10L13 12V25a5 4 0 1 1-2-3.2Z" />
         </svg>
       </button>
       <section class="silk collage" id="card" tabindex="-1">
@@ -140,20 +128,67 @@
           7 հուլիսի 2027<br />Հայաստան
         </article>
       </section>
+      <section class="countdown">
+        <h2>Մեր հարսանիքին մնացել է</h2>
+        <div role="timer" id="clock">
+          <div><span>00</span>օր</div>
+          <div><span>00</span>ժամ</div>
+          <div><span>00</span>րոպե</div>
+          <div><span>00</span>վայրկյան</div>
+        </div>
+      </section>
       <section>
         <h2>Օրը և վայրը</h2>
         7 հուլիսի 2027
         <p>15։00 · Պսակադրություն<br />Գեղարդի վանք, Գառնի–Գեղարդ</p>
 
         <p>
-          <a href="https://yandex.com/maps/-/CXtXUS0K" target="_blank" rel="noopener"
-            >Տեսնել քարտեզի վրա</a
+          <a
+            href="https://yandex.com/maps/-/CXtXUS0K"
+            target="_blank"
+            rel="noopener"
+            class="map"
+            aria-label="Գեղարդ․ տեսնել քարտեզի վրա"
           >
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <path id="circle149" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" />
+              </defs>
+              <text fill="currentColor">
+                <textPath href="#circle149" textLength="288">
+                  ՏԵՍՆԵԼ ՔԱՐՏԵԶԸ · ՏԵՍՆԵԼ ՔԱՐՏԵԶԸ ·
+                </textPath>
+              </text>
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                d="M60 88Q42 62 42 50a18 18 0 1 1 36 0Q78 62 60 88ZM60 61C39 44 56 40 60 48C64 40 81 44 60 61Z"
+              /></svg
+          ></a>
         </p>
         <p>17։00 · Ամուսնության գրանցում<br />17։30 · Հարսանյաց հանդիսություն<br />«Ադանա»</p>
-        <a href="https://yandex.com/maps/-/CXtXUPP3" target="_blank" rel="noopener"
-          >Տեսնել քարտեզի վրա</a
+        <a
+          href="https://yandex.com/maps/-/CXtXUPP3"
+          target="_blank"
+          rel="noopener"
+          class="map"
+          aria-label="Ադանա․ տեսնել քարտեզի վրա"
         >
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="circle154" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" /></defs>
+            <text fill="currentColor">
+              <textPath href="#circle154" textLength="288">
+                ՏԵՍՆԵԼ ՔԱՐՏԵԶԸ · ՏԵՍՆԵԼ ՔԱՐՏԵԶԸ ·
+              </textPath>
+            </text>
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              d="M60 88Q42 62 42 50a18 18 0 1 1 36 0Q78 62 60 88ZM60 61C39 44 56 40 60 48C64 40 81 44 60 61Z"
+            /></svg
+        ></a>
       </section>
       <section>
         <h2>Տրանսպորտ</h2>
@@ -295,35 +330,15 @@
           </li>
         </ol>
       </section>
-      <section>
-        <h2>Հագուստ</h2>
-        <div
-          class="colors"
-          aria-label="Ավազագույն, մոխրաշագանակագույն, շագանակագույն, եղեսպակի կանաչ և բաց երկնագույն"
-        >
-          <b></b><b></b><b></b><b></b><b></b>
-        </div>
-        <p>
-          Ուրախ կլինենք ձեզ տեսնել երեկոյան հագուստով։ Սպիտակն ու փղոսկրագույնը թողնենք հարսնացուին։
-        </p>
-      </section>
+      <figure>
+        <img loading="lazy" src="assets/boat.webp" alt="Տիգրանն ու Աննան նավակում՝ մայրամուտին" />
+      </figure>
       <section>
         <h2>Նվերներ</h2>
         <p>
           Ձեր ներկայությունն ամենաթանկ նվերն է մեզ համար։ Ցանկության դեպքում կարող եք նվերով աջակցել
           մեր հարսանեկան ճանապարհորդությանը։
         </p>
-      </section>
-      <section>
-        <h2>Հաճախ տրվող հարցեր</h2>
-        <details open>
-          <summary>Կարո՞ղ եմ ուղեկցով գալ։</summary>
-          <p>Այո՛։ Խնդրում ենք հյուրերի քանակը նշելիս հաշվել նաև ձեր ուղեկցին։</p>
-        </details>
-        <details>
-          <summary>Ե՞րբ հասնել եկեղեցի։</summary>
-          <p>Խնդրում ենք մոտենալ մինչև ժամը 15։00-ն։</p>
-        </details>
       </section>
       <section class="silk">
         <h2>Մասնակցության հաստատում</h2>

@@ -66,3 +66,23 @@ form.onsubmit = async (e) => {
     form.inert = false;
   }
 };
+
+const weddingTime = Date.parse("2027-07-07T11:00:00+04:00");
+const digits = document.querySelectorAll("#clock span");
+function updateCountdown() {
+  const remaining = Math.ceil((weddingTime - Date.now()) / 1000);
+  if (remaining <= 0) {
+    document.querySelector(".countdown h2").textContent = "Մեր հարսանիքը";
+    document.querySelector("#clock").replaceWith("07․07․2027");
+    return;
+  }
+  const values = [
+    Math.floor(remaining / 86400),
+    Math.floor(remaining / 3600) % 24,
+    Math.floor(remaining / 60) % 60,
+    remaining % 60,
+  ];
+  digits.forEach((digit, i) => (digit.textContent = String(values[i]).padStart(2, "0")));
+  setTimeout(updateCountdown, 1000 - (Date.now() % 1000));
+}
+updateCountdown();
