@@ -292,7 +292,7 @@ button:disabled {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: #39050e url(assets/velvet.svg) center/100% 100% no-repeat;
+  background: #39050e url(assets/velvet.png) center/cover no-repeat;
 }
 .silk {
   background: #420511 url(assets/velvet.svg) center/100% 100% no-repeat;
