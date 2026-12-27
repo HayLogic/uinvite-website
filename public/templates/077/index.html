@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="hy">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Տիգրան և Աննա • Հարսանյաց հրավեր</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="silk">
+      <small>ՄԵՆՔ ԱՄՈՒՍՆԱՆՈՒՄ ԵՆՔ</small>
+      <h1>Տիգրան <i>և</i> Աննա</h1>
+      <button id="locket" aria-expanded="false" aria-controls="invitation">
+        <svg viewBox="0 0 420 302" aria-hidden="true">
+          <defs>
+            <linearGradient id="silver" x2=".8" y2="1">
+              <stop stop-color="#736760" />
+              <stop offset=".16" stop-color="white" />
+              <stop offset=".28" stop-color="#b7aca5" />
+              <stop offset=".46" stop-color="white" />
+              <stop offset=".73" stop-color="#998e87" />
+              <stop offset=".84" stop-color="#fcf9ee" />
+              <stop offset="1" stop-color="#605047" />
+            </linearGradient>
+            <radialGradient id="pearl" cx=".42" cy=".32" r=".68">
+              <stop stop-color="white" />
+              <stop offset=".52" stop-color="#efeeec" />
+              <stop offset=".78" stop-color="#c2bbb6" />
+              <stop offset=".91" stop-color="#726961" />
+              <stop offset="1" stop-color="#fff" />
+            </radialGradient>
+            <linearGradient id="ribbon" x2="0" y2="1">
+              <stop stop-color="#fff9e9" />
+              <stop offset=".42" stop-color="#bba081" />
+              <stop offset=".6" stop-color="#fff7df" />
+              <stop offset="1" stop-color="#d1bda2" />
+            </linearGradient>
+            <path
+              id="heart"
+              d="M0 32 C-40 -13 -94 12 -91 67 Q-90 127 0 182 Q90 127 91 67 C94 12 40 -13 0 32Z"
+            />
+            <clipPath id="cut"><use href="#heart" /></clipPath>
+            <g id="rim" fill="none">
+              <use href="#heart" stroke="#554942" stroke-width="16" />
+              <use href="#heart" stroke="url(#silver)" stroke-width="14" />
+              <use href="#heart" stroke="#786e65" stroke-width="4" />
+              <use
+                href="#heart"
+                stroke="#fff8ee"
+                stroke-width="3"
+                stroke-dasharray="1 4"
+                stroke-linecap="round"
+              />
+            </g>
+            <g id="bow">
+              <path d="M0 53 Q-55 77 -116 111 L-92 111 Q-46 76 0 58" fill="url(#ribbon)" />
+              <path
+                d="M0 55 C-119 -72 -104 67 0 55Z"
+                fill="none"
+                stroke="url(#ribbon)"
+                stroke-width="10"
+              />
+            </g>
+          </defs>
+          <g class="pendant">
+            <g transform="translate(310 0)">
+              <circle cy="102" r="14" stroke="url(#silver)" stroke-width="5" fill="none" />
+              <path
+                d="M-16 55 Q0 151 16 55Z"
+                fill="url(#silver)"
+                stroke="#efe5d4"
+                stroke-width="2"
+              />
+              <use href="#bow" />
+              <use href="#bow" transform="scale(-1 1)" />
+              <rect x="-11" y="46" width="22" height="17" rx="4" fill="url(#ribbon)" />
+            </g>
+            <g transform="translate(310 104)">
+              <image
+                href="assets/balcony.webp"
+                x="-94"
+                width="188"
+                height="188"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#cut)"
+              />
+              <use href="#rim" />
+              <rect x="-104" y="49" width="10" height="53" rx="4" fill="url(#silver)" />
+              <g class="lid">
+                <use href="#heart" fill="url(#pearl)" />
+                <text y="101" fill="#877d75" text-anchor="middle">Տ և Ա</text>
+                <image
+                  class="inside"
+                  transform="scale(-1 1)"
+                  href="assets/garden.webp"
+                  x="-94"
+                  width="188"
+                  height="188"
+                  preserveAspectRatio="xMidYMid slice"
+                  clip-path="url(#cut)"
+                />
+                <use href="#rim" />
+              </g>
+            </g>
+          </g>
+        </svg>
+        <span>Սեղմեք՝ բացելու համար</span>
+      </button>
+    </header>
+    <main id="invitation" hidden>
+      <audio id="music" src="assets/music.mp3" preload="none" loop></audio>
+      <button id="sound" type="button" aria-label="Միացնել երաժշտությունը">
+        <svg
+          viewBox="0 0 24 24"
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 9h4l5-4v14l-5-4H3Z" />
+          <path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14" />
+          <path class="off" d="m16 10 5 5m-5 0 5-5" />
+        </svg>
+      </button>
+      <section class="silk collage" id="card" tabindex="-1">
+        <div class="strip">
+          <img src="assets/dance.webp" alt="" /><img src="assets/boat.webp" alt="" /><img
+            src="assets/stairs.webp"
+            alt=""
+          />
+        </div>
+        <article>
+          Սիրով հրավիրում ենք ձեզ<br />մեր հարսանիքին
+          <h2>Տիգրան<br />և Աննա</h2>
+          7 հուլիսի 2027<br />Հայաստան
+        </article>
+      </section>
+      <section>
+        <h2>Օրը և վայրը</h2>
+        7 հուլիսի 2027
+        <p>15։00 · Պսակադրություն<br />Գեղարդի վանք, Գառնի–Գեղարդ</p>
+
+        <p>
+          <a href="https://yandex.com/maps/-/CXtXUS0K" target="_blank" rel="noopener"
+            >Տեսնել քարտեզի վրա</a
+          >
+        </p>
+        <p>17։00 · Ամուսնության գրանցում<br />17։30 · Հարսանյաց հանդիսություն<br />«Ադանա»</p>
+        <a href="https://yandex.com/maps/-/CXtXUPP3" target="_blank" rel="noopener"
+          >Տեսնել քարտեզի վրա</a
+        >
+      </section>
+      <section>
+        <h2>Տրանսպորտ</h2>
+        <p>
+          Եթե եկեղեցուց սրահ հասնելու համար մեքենայի կարիք ունեք, խնդրում ենք նշել դա մասնակցության
+          ձևում։
+        </p>
+      </section>
+      <section>
+        <h2>Օրվա ծրագիրը</h2>
+        <ol id="timeline">
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-house-heart"
+              aria-hidden="true"
+            >
+              <path
+                d="M8.62 13.8A2.25 2.25 0 1 1 12 10.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z"
+              ></path>
+              <path
+                d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              ></path></svg
+            ><strong>11։00</strong>Հարսի տուն
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-house"
+              aria-hidden="true"
+            >
+              <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+              <path
+                d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              ></path></svg
+            ><strong>13։00</strong>Փեսայի տուն
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-church"
+              aria-hidden="true"
+            >
+              <path d="M10 9h4"></path>
+              <path d="M12 7v5"></path>
+              <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+              <path
+                d="m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9"
+              ></path>
+              <path
+                d="M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14"
+              ></path></svg
+            ><strong>15։00</strong>Պսակադրություն<br />Գեղարդի վանք
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-camera"
+              aria-hidden="true"
+            >
+              <path
+                d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+              ></path>
+              <circle cx="12" cy="13" r="3"></circle></svg
+            ><strong>16։00</strong>Ֆոտոսեսիա
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-scroll-text"
+              aria-hidden="true"
+            >
+              <path d="M15 12h-5"></path>
+              <path d="M15 8h-5"></path>
+              <path d="M19 17V5a2 2 0 0 0-2-2H4"></path>
+              <path
+                d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"
+              ></path></svg
+            ><strong>17։00</strong>Ամուսնության գրանցում<br />«Ադանա»
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="0.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-utensils"
+              aria-hidden="true"
+            >
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+              <path d="M7 2v20"></path>
+              <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg
+            ><strong>17։30</strong>Հարսանյաց հանդիսություն<br />«Ադանա»
+          </li>
+        </ol>
+      </section>
+      <section>
+        <h2>Հագուստ</h2>
+        <div
+          class="colors"
+          aria-label="Ավազագույն, մոխրաշագանակագույն, շագանակագույն, եղեսպակի կանաչ և բաց երկնագույն"
+        >
+          <b></b><b></b><b></b><b></b><b></b>
+        </div>
+        <p>
+          Ուրախ կլինենք ձեզ տեսնել երեկոյան հագուստով։ Սպիտակն ու փղոսկրագույնը թողնենք հարսնացուին։
+        </p>
+      </section>
+      <section>
+        <h2>Նվերներ</h2>
+        <p>
+          Ձեր ներկայությունն ամենաթանկ նվերն է մեզ համար։ Ցանկության դեպքում կարող եք նվերով աջակցել
+          մեր հարսանեկան ճանապարհորդությանը։
+        </p>
+      </section>
+      <section>
+        <h2>Հաճախ տրվող հարցեր</h2>
+        <details open>
+          <summary>Կարո՞ղ եմ ուղեկցով գալ։</summary>
+          <p>Այո՛։ Խնդրում ենք հյուրերի քանակը նշելիս հաշվել նաև ձեր ուղեկցին։</p>
+        </details>
+        <details>
+          <summary>Ե՞րբ հասնել եկեղեցի։</summary>
+          <p>Խնդրում ենք մոտենալ մինչև ժամը 15։00-ն։</p>
+        </details>
+      </section>
+      <section class="silk">
+        <h2>Մասնակցության հաստատում</h2>
+        <form id="reply">
+          <label
+            >Անուն և ազգանուն<input
+              name="guest"
+              required
+              maxlength="90"
+              pattern=".*\S.*"
+              autocomplete="name"
+          /></label>
+          <fieldset>
+            <legend>Կմասնակցե՞ք հարսանիքին։</legend>
+            <label
+              ><input type="radio" name="coming" value="yes" required /> Սիրով կմասնակցեմ</label
+            >
+            <label><input type="radio" name="coming" value="no" /> Ցավոք, չեմ կարողանա գալ</label>
+          </fieldset>
+          <fieldset>
+            <legend>Ո՞ւմ կողմից եք հրավիրված։</legend>
+            <label><input type="radio" name="side" value="groom" required /> Փեսայի կողմից</label>
+            <label><input type="radio" name="side" value="bride" /> Հարսի կողմից</label>
+          </fieldset>
+          <fieldset id="extra" hidden>
+            <label
+              >Հյուրերի թիվը՝ ներառյալ ձեզ<input
+                type="number"
+                name="count"
+                value="1"
+                min="1"
+                required /></label
+            ><label><input type="checkbox" name="ride" /> Տրանսպորտի կարիք ունեմ</label>
+          </fieldset>
+          <button>Ուղարկել պատասխանը</button><output aria-live="polite"></output>
+        </form>
+        <p>Սիրով՝ Տիգրան և Աննա</p>
+      </section>
+    </main>
+    <script src="rsvp.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
