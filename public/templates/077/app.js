@@ -45,7 +45,6 @@ form.onsubmit = async (e) => {
     attendance,
     side: fields.get("side"),
     guest_count: attendance === "yes" ? Number(fields.get("count")) : 0,
-    message: fields.has("ride") ? "Տրանսպորտի կարիք ունեմ" : "",
   };
   submit.disabled = true;
   form.inert = true;
