@@ -135,12 +135,24 @@ article {
   width: min(62vw, 500px);
   font-size: clamp(13px, 2.2vw, 20px);
 }
+.names,
+.venues {
+  position: relative;
+  isolation: isolate;
+}
+.ornament {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
 .names {
   display: grid;
   place-content: center;
   margin: 14px 0;
   aspect-ratio: 400/380;
-  background: url(assets/lace-heart.svg) center/contain no-repeat;
   color: #641127;
   font-size: min(10vw, 78px);
   line-height: 1.04;
@@ -357,7 +369,6 @@ figure img {
   width: min(100%, 480px);
   margin: 24px auto 0;
   padding: clamp(85px, 23vw, 124px) 0;
-  background: url(assets/silver-frame.svg) center/100% 100% no-repeat;
   filter: drop-shadow(0 9px 12px #15010799);
   color: #391e22;
   font-size: clamp(14px, 3.6vw, 19px);
