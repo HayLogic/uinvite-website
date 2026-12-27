@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" preserveAspectRatio="none">
+<defs>
+<radialGradient id="paper" gradientUnits="userSpaceOnUse" cx="200" cy="300" r="185" gradientTransform="translate(0 -180) scale(1 1.6)"><stop stop-color="#fffaf3"/><stop offset=".78" stop-color="#f4e9e1"/><stop offset="1" stop-color="#b49e94"/></radialGradient>
+<linearGradient id="metal" x2=".75" y2=".6" spreadMethod="reflect">
+<stop stop-color="#51443e"/><stop offset=".18" stop-color="#fffdf8"/><stop offset=".32" stop-color="#ac9d94"/><stop offset=".45" stop-color="#504541"/><stop offset=".63" stop-color="#e5d7cc"/><stop offset=".76" stop-color="#fff"/><stop offset="1" stop-color="#786b62"/>
+</linearGradient>
+<path id="rim" d="M200 40Q141 12 104 69C84 100 9 99 26 210Q39 284 24 300"/>
+<path id="scroll" d="M199 50C148 11 101 63 135 68C155 72 150 44 137 56M112 63C89 71 105 97 76 104S19 144 32 184M23 231Q44 289 18 297M38 281C42 233 3 154 64 135C89 127 89 103 73 111C60 117 72 128 76 118"/>
+<g id="quarter" stroke-linecap="round">
+<path d="M200 40Q141 12 104 69C84 100 9 99 26 210Q39 284 24 300V301H201V40Z" fill="url(#paper)"/>
+<g fill="none">
+<use href="#rim" stroke="#453937" stroke-width="20"/>
+<use href="#rim" stroke="url(#metal)" stroke-width="17"/>
+<use href="#rim" stroke="#79695e" stroke-width="9"/>
+<use href="#rim" stroke="#fff6ef" stroke-width="5"/>
+<use href="#rim" stroke="#5b514b" stroke-width="3" stroke-dasharray="1 5"/>
+<use href="#scroll" stroke="#52443e" stroke-width="9"/>
+<use href="#scroll" stroke="url(#metal)" stroke-width="7"/>
+<use href="#scroll" stroke="#fffbef" stroke-width="1.2"/>
+</g></g>
+<g id="top"><use href="#quarter"/><use href="#quarter" transform="translate(400) scale(-1 1)"/></g>
+<g id="leaf" fill="url(#metal)" stroke="#655952">
+<path d="M0 0C-24-25-6-35 0-49C6-35 24-25 0 0Z"/><path d="M0-6V-40" stroke="#fffcf2"/>
+</g>
+<g id="flower">
+<use href="#leaf"/><use href="#leaf" transform="rotate(37) scale(.85)"/><use href="#leaf" transform="rotate(-37) scale(.85)"/>
+<use href="#leaf" transform="rotate(72) scale(.68)"/><use href="#leaf" transform="rotate(-72) scale(.68)"/>
+<use href="#leaf" transform="rotate(180) scale(.48)"/>
+<circle r="10" fill="url(#metal)" stroke="#594c43"/><circle r="6" fill="#fff6ea" stroke="#88766d"/>
+</g>
+</defs>
+<use href="#top"/><use href="#top" transform="translate(0 600) scale(1 -1)"/>
+<use href="#flower" transform="translate(200 52)"/>
+<use href="#flower" transform="translate(200 548) rotate(180)"/>
+<use href="#flower" transform="translate(22 300) rotate(90) scale(.64)"/>
+<use href="#flower" transform="translate(378 300) rotate(-90) scale(.64)"/>
+</svg>

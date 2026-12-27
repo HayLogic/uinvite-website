@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380">
+<defs>
+<path id="heart" d="M200 353C165 318 23 228 23 120C23 20 132-12 200 71C268-12 377 20 377 120C377 228 235 318 200 353Z"/>
+<linearGradient id="paper" x2="1" y2="1"><stop stop-color="#e7d4c0"/><stop offset=".45" stop-color="#fffaf0"/><stop offset="1" stop-color="#eadaca"/></linearGradient>
+</defs>
+<g stroke-linecap="round" fill="none">
+<use href="#heart" stroke="#f9efdf" stroke-width="34" stroke-dasharray=".1 16"/>
+<use href="#heart" stroke="#ba9d80" stroke-width="23" stroke-dasharray=".1 16"/>
+<use href="#heart" stroke="#fff8ed" stroke-width="21" stroke-dasharray=".1 16"/>
+<use href="#heart" stroke="#b79877" stroke-width="9" stroke-dasharray=".1 16"/>
+<use href="#heart" fill="url(#paper)" stroke="#fffdf6" stroke-width="7"/>
+<use href="#heart" stroke="#b9a082" stroke-width="2" stroke-dasharray="1 5"/>
+<use href="#heart" transform="translate(14 12) scale(.93)" stroke="#d0b9a0" stroke-width="1.6"/>
+</g></svg>

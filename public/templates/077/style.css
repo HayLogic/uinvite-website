@@ -119,11 +119,11 @@ form {
 }
 .strip {
   background: white;
-  width: min(28vw, 210px);
+  width: min(26vw, 210px);
   padding: 1%;
   display: grid;
   gap: 10px;
-  transform: rotate(-9deg);
+  transform: rotate(-7deg);
 }
 .strip img {
   width: 100%;
@@ -132,21 +132,22 @@ form {
 }
 article {
   position: relative;
-  background: #f8eee0;
-  color: #740e21;
-  width: min(60vw, 440px);
-  padding: min(12vw, 90px) min(4vw, 32px);
-  border-radius: 49%;
-  box-shadow:
-    0 0 0 3px #741121,
-    0 0 0 8px #fff5e4,
-    0 0 0 11px #d3bb9e;
-  font-size: clamp(12px, 2vw, 19px);
+  width: min(62vw, 500px);
+  font-size: clamp(13px, 2.2vw, 20px);
 }
-article h2 {
-  margin: 20px 0;
-  font-size: clamp(33px, 7vw, 72px);
+.names {
+  display: grid;
+  place-content: center;
+  margin: 14px 0;
+  aspect-ratio: 400/380;
+  background: url(assets/lace-heart.svg) center/contain no-repeat;
+  color: #641127;
+  font-size: min(10vw, 78px);
+  line-height: 1.04;
+  padding-bottom: 4%;
+  filter: drop-shadow(0 8px 9px #19000688);
 }
+
 ol {
   list-style: none;
   position: relative;
@@ -326,21 +327,6 @@ button:disabled {
   left: 0;
   transform: translateX(-50%);
 }
-.map {
-  display: inline-block;
-  width: 118px;
-  color: #f7e5ce;
-}
-.map text {
-  font:
-    12px book,
-    serif;
-}
-.map:hover,
-.map:focus-visible {
-  color: white;
-  transform: scale(1.08);
-}
 li svg {
   display: block;
   margin: 0 auto 6px;
@@ -367,15 +353,48 @@ figure img {
     animation: none;
   }
 }
-.location {
+.venues {
+  width: min(100%, 480px);
+  margin: 24px auto 0;
+  padding: clamp(85px, 23vw, 124px) 0;
+  background: url(assets/silver-frame.svg) center/100% 100% no-repeat;
+  filter: drop-shadow(0 9px 12px #15010799);
+  color: #391e22;
+  font-size: clamp(14px, 3.6vw, 19px);
+  line-height: 1.55;
+}
+.venues > div {
+  width: 71%;
+  margin: auto;
+  text-wrap: balance;
+}
+.venues time {
   display: block;
-  width: min(86%, 390px);
-  aspect-ratio: 450/310;
-  object-fit: cover;
-  object-position: center top;
-  margin: 30px auto 24px;
-  border: 4px solid #fff4de;
-  outline: 1px solid #d6b68c;
-  outline-offset: 5px;
-  border-radius: 48% 48% 4px 4px / 36% 36% 4px 4px;
+  font:
+    clamp(32px, 8vw, 42px)/1.25 Georgia,
+    serif;
+}
+.venues a {
+  display: block;
+  width: fit-content;
+  margin: auto;
+  padding: 9px 0;
+  color: #751328;
+  text-underline-offset: 4px;
+}
+.venues > div + div:before {
+  content: "✧";
+  display: block;
+  line-height: 1;
+  width: 50%;
+  margin: 14px auto;
+  background: linear-gradient(
+      90deg,
+      transparent,
+      #694e45 39%,
+      transparent 40% 60%,
+      #694e45 61%,
+      transparent
+    )
+    center/100% 1px no-repeat;
 }
