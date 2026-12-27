@@ -366,46 +366,60 @@ figure img {
   }
 }
 .venues {
-  width: min(100%, 480px);
-  margin: 24px auto 0;
-  padding: clamp(85px, 23vw, 124px) 0;
-  filter: drop-shadow(0 9px 12px #15010799);
-  color: #391e22;
-  font-size: clamp(14px, 3.6vw, 19px);
-  line-height: 1.55;
+  width: min(100%, calc(100vw - 62px), 560px);
+  margin: 54px auto 0;
+  display: grid;
+  gap: 60px;
+  color: #46231e;
+  font-size: clamp(14px, 3vw, 18px);
 }
 .venues > div {
-  width: 71%;
-  margin: auto;
-  text-wrap: balance;
+  position: relative;
+  isolation: isolate;
+  width: 85%;
+  padding: 28px 12px 16px;
+  background: linear-gradient(125deg, #efddc7, #fff8ec 50%, #efdfca);
+  border-radius: 20px;
+  outline: 1px solid #ad9075;
+  outline-offset: -7px;
+  transform: rotate(4deg);
+  filter: drop-shadow(0 6px 8px #16000680);
+}
+.venues > div:last-child {
+  justify-self: end;
+  transform: rotate(-5deg);
+}
+.venues > div:before {
+  content: "";
+  position: absolute;
+  inset: -15px;
+  z-index: -1;
+  border: 17px solid transparent;
+  border-image: url(assets/lace.svg) 24 round;
+  pointer-events: none;
+}
+.venues > div:after {
+  content: "";
+  position: absolute;
+  inset: 11px;
+  border: 1px dashed #b59a78;
+  border-radius: 14px;
+  pointer-events: none;
+}
+.venues h3 {
+  font:
+    normal clamp(31px, 7vw, 50px)/1.2 script,
+    serif;
+  margin: 0 0 12px;
 }
 .venues time {
-  display: block;
-  font:
-    clamp(32px, 8vw, 42px)/1.25 Georgia,
-    serif;
+  font-weight: bold;
 }
 .venues a {
   display: block;
   width: fit-content;
-  margin: auto;
-  padding: 9px 0;
+  margin: 4px auto 0;
+  padding: 10px;
   color: #751328;
   text-underline-offset: 4px;
-}
-.venues > div + div:before {
-  content: "✧";
-  display: block;
-  line-height: 1;
-  width: 50%;
-  margin: 14px auto;
-  background: linear-gradient(
-      90deg,
-      transparent,
-      #694e45 39%,
-      transparent 40% 60%,
-      #694e45 61%,
-      transparent
-    )
-    center/100% 1px no-repeat;
 }
