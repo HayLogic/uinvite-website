@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Տիգրան և Աննա • Հարսանյաց հրավեր</title>
-    <link rel="stylesheet" href="style.css?v=077-lace-3" />
+    <link rel="stylesheet" href="style.css?v=077-story-4" />
   </head>
   <body class="velvet">
     <header>
@@ -111,8 +111,20 @@
     <main id="invitation" hidden>
       <audio id="music" src="assets/music.mp3" preload="none" loop></audio>
       <button id="sound" type="button" aria-label="Միացնել երաժշտությունը">
-        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" fill="currentColor">
-          <path d="M11 7L27 4V22a5 4 0 1 1-2-3.2V10L13 12V25a5 4 0 1 1-2-3.2Z" />
+        <svg
+          viewBox="0 0 24 24"
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 9h4l5-4v14l-5-4H3Z" />
+          <path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14" />
+          <path class="off" d="m16 10 5 5m-5 0 5-5" />
         </svg>
       </button>
       <section class="collage" id="card" tabindex="-1">
@@ -182,6 +194,27 @@
           7 հուլիսի 2027<br />Հայաստան
         </article>
       </section>
+      <section class="story" aria-labelledby="story-title">
+        <div>
+          <h2 id="story-title">Մեր սիրո պատմությունը</h2>
+          <p>
+            Մի օր նկատեցինք, որ ապագայի մասին խոսելիս երկուսս էլ «ես»-ի փոխարեն ասում ենք «մենք»։
+          </p>
+          <p>
+            Այդ «մենք»-ի մեջ այնքան բան կա․ մի հայացք, որից երկուսս էլ ժպտում ենք, մի պար
+            մայրամուտին, իրար ամուր բռնած ձեռքեր ու լռություն, որում այնքան լավ ենք հասկանում իրար։
+          </p>
+          <p>
+            Հուլիսի 7-ին այդ նույն ձեռքերը բռնած՝ իրար «այո» ենք ասելու։ Ուզում ենք, որ այդ պահին
+            դուք էլ մեր կողքին լինեք։
+          </p>
+        </div>
+        <div class="memories">
+          <img src="assets/balcony.webp" alt="Տիգրանն ու Աննան պատշգամբում" />
+          <img src="assets/dance.webp" alt="Պար մայրամուտին" />
+          <img src="assets/garden.webp" alt="Գրկախառնություն վարդերի այգում" />
+        </div>
+      </section>
       <section class="countdown">
         <h2>Մեր հարսանիքին մնացել է</h2>
         <div role="timer" id="clock">
@@ -193,7 +226,69 @@
       </section>
       <section>
         <h2>Օրը և վայրը</h2>
-        7 հուլիսի 2027
+        <table class="calendar">
+          <caption>
+            Հուլիս 2027
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Երկ</th>
+              <th scope="col">Երք</th>
+              <th scope="col">Չրք</th>
+              <th scope="col">Հնգ</th>
+              <th scope="col">Ուրբ</th>
+              <th scope="col">Շբթ</th>
+              <th scope="col">Կիր</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>1</td>
+              <td>2</td>
+              <td>3</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>6</td>
+              <td><time datetime="2027-07-07" aria-label="Հուլիսի 7, հարսանիքի օրը">7</time></td>
+              <td>8</td>
+              <td>9</td>
+              <td>10</td>
+              <td>11</td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>13</td>
+              <td>14</td>
+              <td>15</td>
+              <td>16</td>
+              <td>17</td>
+              <td>18</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>20</td>
+              <td>21</td>
+              <td>22</td>
+              <td>23</td>
+              <td>24</td>
+              <td>25</td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>27</td>
+              <td>28</td>
+              <td>29</td>
+              <td>30</td>
+              <td>31</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
         <div class="venues">
           <div>
             <h3>Գեղարդի վանք</h3>
@@ -245,102 +340,108 @@
           </li>
           <li>
             <svg
-              viewBox="0 0 110 84"
-              width="82"
-              height="66"
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.25"
+              stroke-width="0.8"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="lucide lucide-house"
               aria-hidden="true"
             >
+              <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
               <path
-                d="M8 62Q3 49 15 39L23 26Q27 20 44 20H65Q75 21 80 38L94 43Q103 46 102 62L95 65H87M72 66H44M27 66L6 64V60H26M11 49L37 51 53 41H80M43 51L48 32Q52 23 58 23H66Q73 23 77 38L49 39M17 38L26 25 50 24 43 39ZM58 40V62H71M61 44h6M87 58Q90 46 101 51M47 62Q43 46 33 52L24 59M21 45V60M24 45V59M27 45V55M30 45V53M13 44V59M16 44V59M19 44V59"
-              />
-              <ellipse cx="36" cy="63" rx="8" ry="11" />
-              <ellipse cx="36" cy="63" rx="4" ry="7" />
-              <ellipse cx="80" cy="61" rx="7" ry="10" />
-              <ellipse cx="80" cy="61" rx="4" ry="6" />
-              <circle cx="10" cy="48" r="4" />
-              <circle cx="36" cy="46" r="5" /></svg
+                d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              ></path></svg
             ><strong>13։00</strong>Փեսայի տուն
           </li>
           <li>
             <svg
-              viewBox="0 0 110 84"
-              width="82"
-              height="66"
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.25"
+              stroke-width="0.8"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="lucide lucide-church"
               aria-hidden="true"
             >
+              <path d="M10 9h4"></path>
+              <path d="M12 7v5"></path>
+              <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
               <path
-                d="M10 77V55L28 36 48 55V77ZM48 77L98 71V49L48 53 28 34 78 33 99 48M21 41V24H41V34M17 25L31 5 46 24 31 20Z M31 5V0M28 2H34M31 6L24 22M31 6L38 22M31 21V34M25 34V29Q27 24 29 29V33M35 32V28Q37 24 39 28V32M7 56L28 33 51 55M17 77V65Q22 55 27 65V77M32 77V65Q37 55 42 65V77M44 37L80 36M47 40L84 39M51 43L89 42M54 46L92 45M54 49L96 48M49 73L98 68"
-              />
-              <circle cx="28" cy="51" r="4" />
-              <path d="M56 68V59q3-8 6 0V68ZM71 66V57q3-8 6 0V66ZM86 64V55q3-8 6 0V64Z" /></svg
+                d="m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9"
+              ></path>
+              <path
+                d="M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14"
+              ></path></svg
             ><strong>15։00</strong>Պսակադրություն<br />Գեղարդի վանք
           </li>
           <li>
             <svg
-              viewBox="0 0 110 84"
-              width="82"
-              height="66"
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.25"
+              stroke-width="0.8"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="lucide lucide-camera"
               aria-hidden="true"
             >
               <path
-                d="M11 24Q6 24 6 30V69Q6 74 12 74H99Q104 74 104 68V29Q104 24 99 24H76L67 12H49L40 24ZM12 24V19H26V24M82 24V17H96V24M6 39H35M81 39H104M7 69H43M74 69H104M35 33L44 15H71L80 33M83 28H99V36H83ZM26 48V58M21 58Q20 66 26 66T31 58"
-              />
-              <circle cx="58" cy="50" r="23" />
-              <circle cx="58" cy="50" r="19" />
-              <circle cx="58" cy="50" r="12" />
-              <path d="M50 48Q51 42 57 42" /></svg
+                d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+              ></path>
+              <circle cx="12" cy="13" r="3"></circle></svg
             ><strong>16։00</strong>Ֆոտոսեսիա
           </li>
           <li>
             <svg
-              viewBox="0 0 110 84"
-              width="82"
-              height="66"
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.25"
+              stroke-width="0.8"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="lucide lucide-scroll-text"
               aria-hidden="true"
             >
+              <path d="M15 12h-5"></path>
+              <path d="M15 8h-5"></path>
+              <path d="M19 17V5a2 2 0 0 0-2-2H4"></path>
               <path
-                d="M29 39L25 14Q25 4 36 3L78 10Q87 12 88 20L90 39Q90 44 80 49L78 24Q78 18 73 17L33 10Q27 9 25 14M34 37L31 15 74 22 76 46M15 48L33 37 47 38M60 40L80 46 67 61Q63 65 57 64L15 53Q11 51 15 48ZM13 51L14 65Q14 68 19 69L57 79Q63 81 68 76L80 62V46M62 64V78M25 50L37 42 68 49 59 58ZM38 50Q38 28 54 35Q64 39 61 54M41 51Q41 34 52 38Q60 41 58 53M49 35L44 28 48 24H55L59 29 52 35M45 28L58 29M48 25L52 35 55 25"
-              /></svg
+                d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"
+              ></path></svg
             ><strong>17։00</strong>Ամուսնության գրանցում<br />«Ադանա»
           </li>
           <li>
             <svg
-              width="76"
-              height="76"
-              viewBox="0 0 116 116"
+              xmlns="http://www.w3.org/2000/svg"
+              width="54"
+              height="54"
+              viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.25"
+              stroke-width="0.8"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="lucide lucide-utensils"
               aria-hidden="true"
             >
-              <path
-                d="M27 19q-5-15 10-13l5 4-2 2 2 6-4 1-1 5-7-3-2 5m1-12 2 3 1-6 9-1M26 23l-9 5q-7 12-5 31l5 1 4-21-1 21 21 1-3-28Q54 28 66 10l-3-3q-12 12-26 18M25 24l13 25-3-24-4 4 6 2-2-5M17 60l-1 6 5 1 1-6M23 62l-2 20-15 23 6 3 19-23 3-12 2 32h6l1-43M6 105q-3 9 9 6l-3-3m24-3-1 6h16l-9-6"
-              />
-              <path
-                d="M63 7q9-9 7 2l-5 4-8 15 13 12 2-6q-8-5-1-13 6-5 12 2 9-1 5 6l-4 1-6 6 2 5q7 1 10 17l5 7-4 3-9-13 1 7q9 7 13 18 5 12 15 17-4 10-16 9-10 8-24 3-15 4-24-8 10-10 13-23l8-18-3-12-14-19 12-22M69 26q7-6 12 5M66 45q5 0 9 6 3-8 7-7M68 60q7 3 15 2M70 66q-5 27 19 41M79 68q6 19 20 26M63 83q-1 14 10 23M66 110l-5 4 10-1 2-4"
-              /></svg
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+              <path d="M7 2v20"></path>
+              <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg
             ><strong>17։30</strong>Հարսանյաց հանդիսություն<br />«Ադանա»
           </li>
         </ol>
