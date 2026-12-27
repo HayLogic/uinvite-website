@@ -4,19 +4,34 @@
 <stop stop-color="#32030c"/><stop offset=".15" stop-color="#530915"/><stop offset=".21" stop-color="#661020"/><stop offset=".32" stop-color="#41050f"/><stop offset=".55" stop-color="#30020a"/><stop offset=".82" stop-color="#520914"/><stop offset=".88" stop-color="#460512"/><stop offset="1" stop-color="#32030c"/>
 </linearGradient>
 <filter id="soft"><feGaussianBlur stdDeviation="1.8"/></filter>
-<g id="drape">
-<path d="M-340 -126 Q-140 50 0 0 Q-125 153 -340 235Z" fill="#3b040e"/>
-<g fill="none" stroke="#240007" stroke-width="15">
-<path id="pleats" d="M-340 -120Q-138 68 0 0M-340 -85Q-155 72 0 0M-340 -38Q-148 90 0 0M-340 5Q-134 95 0 0M-340 65Q-138 110 0 0M-340 116Q-127 119 0 0M-340 167Q-114 127 0 0M-340 215Q-130 157 0 0"/>
-<use href="#pleats" transform="translate(0 -6)" stroke="#590d1b" stroke-width="8"/>
-<use href="#pleats" transform="translate(0 -9)" stroke="#7d2332" stroke-width="2.5"/>
-</g></g>
-</defs>
-<rect width="540" height="850" fill="#3b040e"/>
-<g filter="url(#soft)">
-<rect x="-15" y="-20" width="580" height="900" fill="url(#fold)"/>
-<path d="M-50 620Q240 423 300 248Q226 545 32 880H-50Z" fill="url(#fold)" transform="skewX(-20) translate(90)"/>
-<use href="#drape" transform="translate(300 255) scale(1 1.12)"/>
-<use href="#drape" transform="translate(300 255) scale(-.79 1.35)"/>
+<path id="left" d="M-40 -55Q54 199 247 247
+ M-40 -10Q55 217 247 247 M-40 38Q58 242 247 247
+ M-40 87Q64 268 247 247 M-40 134Q65 291 247 247
+ M-40 179Q72 319 247 247 M-40 226Q68 354 247 247
+ M-40 275Q70 389 247 247 M-40 323Q59 430 247 247
+ M-40 376Q55 459 247 247 M-40 424Q50 486 247 247
+ M-40 468Q62 516 247 247"/>
+<path id="right" d="M247 247Q375 353 600 375
+ M247 247Q365 371 600 398 M247 247Q378 400 600 429
+ M247 247Q380 427 600 467 M247 247Q365 446 600 509
+ M247 247Q358 473 600 561 M247 247Q370 524 600 625
+ M247 247Q361 563 600 687 M247 247Q340 590 600 756
+ M247 247Q353 660 600 827 M247 247Q361 722 600 908"/>
+<g id="folds">
+ <use href="#left"/><use href="#right"/>
+ <path d="M37 -50Q122 150 247 247 M79 -50Q145 149 247 247 M-14 -45Q95 189 247 247
+ M366 -40Q460 236 596 340 M408 -40Q493 218 596 302 M459 -40Q523 178 596 250 M505 -40Q554 141 596 201"/>
 </g>
+</defs>
+<rect width="540" height="850" fill="#39050e"/>
+<g filter="url(#soft)">
+ <rect x="-20" y="-20" width="590" height="900" fill="url(#fold)" transform="skewX(-1)"/>
+ <path fill="#410511" d="M-45 -80H75Q155 143 247 247Q367 348 580 368V940Q349 711 247 247Q56 527 -45 502Z M350 -50H600V360Q457 210 350 -50"/>
+ <g fill="none">
+  <use href="#folds" stroke="#2b0009" stroke-width="16"/>
+  <use href="#folds" stroke="#540c19" stroke-width="9" y="-6"/>
+  <use href="#folds" stroke="#781d2b" stroke-width="2.8" y="-9"/>
+ </g>
+</g>
+<rect width="540" height="850" fill="#36020c" opacity=".38"/>
 </svg>

@@ -283,6 +283,17 @@ button:disabled {
     transform: rotate(360deg);
   }
 }
+.velvet {
+  isolation: isolate;
+}
+.velvet::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: #39050e url(assets/velvet.svg) center/100% 100% no-repeat;
+}
 .silk {
   background: #420511 url(assets/velvet.svg) center/100% 100% no-repeat;
 }
