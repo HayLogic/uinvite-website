@@ -362,19 +362,33 @@ li svg {
   filter: drop-shadow(0 0 7px #f5d9aa36);
 }
 figure {
-  width: min(82%, 440px);
+  position: relative;
+  width: min(100%, 540px);
+  aspect-ratio: 1199 / 1312;
   margin: 32px auto;
+  overflow: clip;
+}
+figure::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 109.425%;
+  height: 91.387%;
+  left: -4.7125%;
+  background: url(assets/venues.png) center/contain no-repeat;
+  transform: rotate(90deg);
 }
 figure img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4/5;
+  position: absolute;
+  width: 48%;
+  height: 71%;
+  top: 14.8%;
+  left: 27.8%;
   object-fit: cover;
   object-position: center 78%;
-  border-radius: 50% 50% 6px 6px / 40% 40% 6px 6px;
-  border: 5px solid #fff4de;
-  outline: 1px solid #d6b68c;
-  outline-offset: 7px;
+  border-radius: 5%;
+  transform: rotate(-4deg);
 }
 
 .venues {
