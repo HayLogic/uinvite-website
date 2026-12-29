@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getTemplates, getDiscountDeadline, type Template } from "@/data/templates";
+import { getTemplates, getDiscountDeadline, discountStart, type Template } from "@/data/templates";
 
 /** Refresh prices at the Armenian discount deadline, even on an open tab. */
 export function useTemplates(initialItems?: Template[]) {
@@ -12,6 +12,7 @@ export function useTemplates(initialItems?: Template[]) {
     const deadlines = items
       .flatMap((item) => (item.discountUntil ? [getDiscountDeadline(item.discountUntil)] : []))
       .filter((time) => time >= now);
+    if (now < discountStart) deadlines.push(discountStart);
     if (!deadlines.length) return;
     const timer = window.setTimeout(
       () => setItems(getTemplates()),

@@ -1,3 +1,4 @@
+import { parseTier } from "@/data/pricing";
 import { orderMessage } from "@/i18n/translate";
 import { useTranslation } from "@/i18n/LanguageProvider";
 import { useTemplates } from "@/components/useTemplates";
@@ -37,7 +38,7 @@ export const Route = createFileRoute("/templates/")({
       {
         property: "og:description",
         content:
-          "Ընտրեք Ձեր միջոցառմանը համապատասխան վեբ հրավիրատոմս՝ Standart և Premium՝ Start, Classic և Plus փաթեթներով։",
+          "Ընտրեք Ձեր միջոցառմանը համապատասխան վեբ հրավիրատոմս՝ Start, Plus, Premium և Premium+ փաթեթներով։",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/templates` },
@@ -63,7 +64,8 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: "childrens", label: categoryLabels.childrens },
   { id: "baptism", label: categoryLabels.baptism },
   { id: "new-year", label: categoryLabels["new-year"] },
-  { id: "commercial", label: categoryLabels.commercial },
+  { id: "events", label: categoryLabels.events },
+  { id: "last-bell", label: categoryLabels["last-bell"] },
   { id: "other", label: categoryLabels.other },
 ];
 
@@ -85,7 +87,7 @@ function TemplatesPage() {
     const category = parts.find((part) => part.startsWith("category-"))?.replace("category-", "");
     const tier = parts.find((part) => part.startsWith("tier-"))?.replace("tier-", "");
     setFilter(category && FILTERS.some((f) => f.id === category) ? (category as Filter) : "all");
-    setTierFilter(tier && Object.hasOwn(tierPrices, tier) ? (tier as TemplateTier) : "all");
+    setTierFilter(parseTier(tier));
   }, [routeHash]);
   const selectFilters = (category: Filter, tier: TierFilter) => {
     setFilter(category);
@@ -212,7 +214,7 @@ function Countdown({ until }: { until: string }) {
 
   return (
     <div className="tpl-countdown">
-      <span className="tpl-countdown-title">{tr("Զեղչի ավարտը՝")}</span>
+      <span className="tpl-countdown-title">{tr("Զեղչը գործում է մինչև ")}{until.split("-").reverse().join(".")} · {tr("Զեղչի ավարտը՝")}</span>
       {tr(" ")}
       <span className="tpl-countdown-time">
         <strong>{days}</strong>

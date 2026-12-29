@@ -91,7 +91,8 @@ const CATEGORIES = [
   { id: "childrens", label: "Մանկական" },
   { id: "other", label: "Այլ" },
   { id: "new-year", label: "Նոր տարի" },
-  { id: "commercial", label: "Կոմերցիոն" },
+  { id: "events", label: "Միջոցառումներ" },
+  { id: "last-bell", label: "Վերջին զանգ" },
 ];
 
 const TEMPLATES = [
@@ -1279,7 +1280,7 @@ function DiscountCountdown({ until }: { until: string }) {
   return (
     <div className="ct-countdown" aria-label={tr("Զեղչի ավարտի հետհաշվարկ")}>
       <div className="ct-countdown-heading">
-        <strong>{tr("Զեղչի ավարտը")}</strong>
+        <strong>{tr("Զեղչը գործում է մինչև ")}{until.split("-").reverse().join(".")}</strong>
         <span>{tr("Մնացել է")}</span>
       </div>
       <div className="ct-countdown-values">
@@ -1306,7 +1307,8 @@ function CatalogTemplates() {
     { id: "childrens", label: TPL_CAT_LABELS.childrens },
     { id: "baptism", label: TPL_CAT_LABELS.baptism },
     { id: "new-year", label: TPL_CAT_LABELS["new-year"] },
-    { id: "commercial", label: TPL_CAT_LABELS.commercial },
+    { id: "events", label: TPL_CAT_LABELS.events },
+    { id: "last-bell", label: TPL_CAT_LABELS["last-bell"] },
     { id: "other", label: TPL_CAT_LABELS.other },
   ];
 

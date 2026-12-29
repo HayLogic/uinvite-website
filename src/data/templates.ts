@@ -85,7 +85,8 @@ export type TemplateCategory =
   | "childrens"
   | "baptism"
   | "new-year"
-  | "commercial"
+  | "events"
+  | "last-bell"
   | "other";
 
 export type { TemplateTier } from "./pricing";
@@ -110,7 +111,7 @@ export interface Template {
   discountUntil?: string;
 }
 
-// 077 and 078 were removed at the owner’s request; other published IDs are unchanged.
+// TODO(owner): 077 has a demo but no catalogue cover; 078, 081, 082 lack demo/cover files.
 const catalogueImages: Record<string, string> = {
   "001": t001,
   "002": t002,
@@ -192,6 +193,8 @@ const catalogueImages: Record<string, string> = {
   "080": t080,
 };
 
+export const discountStart = Date.parse("2027-01-01T00:00:00+04:00");
+
 export function getDiscountDeadline(until: string): number {
   return new Date(`${until}T23:59:59.999+04:00`).getTime();
 }
@@ -199,9 +202,9 @@ export function getDiscountDeadline(until: string): number {
 export function getTemplates(now = Date.now()): Template[] {
   return orderTemplates(Object.entries(catalogueImages).map(([code, image]) => {
     const assignment = templateAssignments[code];
-    const activeSale = Boolean(assignment.discountTo && assignment.discountUntil && now <= getDiscountDeadline(assignment.discountUntil));
+    const activeSale = Boolean(assignment.discountTo && assignment.discountUntil && now >= discountStart && now <= getDiscountDeadline(assignment.discountUntil));
     return {
-      code, image, category: (Number(code) >= 67 && Number(code) <= 76 ? "new-year" : assignment.category) as TemplateCategory, tier: assignment.tier,
+      code, image, category: assignment.category, tier: assignment.tier,
       badges: assignment.badges.filter((badge) => badge !== "discount" || activeSale),
       price: tierPrices[activeSale ? assignment.discountTo! : assignment.tier],
       ...(activeSale ? { discountTo: assignment.discountTo, discountUntil: assignment.discountUntil } : {}),
@@ -226,7 +229,8 @@ export const categoryLabels: Record<TemplateCategory, string> = {
   childrens: "Մանկական",
   baptism: "Կնունք",
   "new-year": "Նոր տարի",
-  commercial: "Կոմերցիոն",
+  events: "Միջոցառումներ",
+  "last-bell": "Վերջին զանգ",
   other: "Այլ",
 };
 

@@ -1,8 +1,8 @@
-import { tierPrices as TPL_TIER_PRICES } from "./pricing";
+import { packagePriceAnswer } from "./pricing";
 export const faqs = [
   {
     q: "Ինչ արժեքից են սկսվում հրավիրատոմսերը։",
-    a: `Standart փաթեթները՝ ${TPL_TIER_PRICES["standart-start"]}, ${TPL_TIER_PRICES["standart-classic"]} և ${TPL_TIER_PRICES["standart-plus"]}։ Premium փաթեթները՝ ${TPL_TIER_PRICES["premium-start"]}, ${TPL_TIER_PRICES["premium-classic"]} և ${TPL_TIER_PRICES["premium-plus"]}։`,
+    a: packagePriceAnswer(),
   },
   {
     q: "Որքա՞ն ժամանակում է պատրաստվում հրավիրատոմսը։",

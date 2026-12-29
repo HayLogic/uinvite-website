@@ -39,10 +39,6 @@
     "ru": "Новый год",
     "en": "New Year"
   },
-  "Կոմերցիոն": {
-    "ru": "Для бизнеса",
-    "en": "Business"
-  },
   "Կորպորատիվ": {
     "ru": "Корпоратив",
     "en": "Corporate"
@@ -419,10 +415,6 @@
     "ru": "Вся коллекция uInvite: веб-приглашения на свадьбу, помолвку, крестины, день рождения, детские, новогодние и корпоративные события — от 4 900 ֏.",
     "en": "Explore uInvite’s collection: wedding, engagement, baptism, birthday, children’s, New Year and corporate web invitations from 4,900 ֏."
   },
-  "Ընտրեք Ձեր միջոցառմանը համապատասխան վեբ հրավիրատոմս՝ Standart և Premium՝ Start, Classic և Plus փաթեթներով։": {
-    "ru": "Выберите веб-приглашение для вашего события: Standart и Premium, пакеты Start, Classic и Plus.",
-    "en": "Choose a web invitation for your event: Standart and Premium, with Start, Classic and Plus packages."
-  },
   "Տեսականի — uInvite վեբ հրավիրատոմսեր": {
     "ru": "Коллекция — веб-приглашения uInvite",
     "en": "Collection — uInvite web invitations"
@@ -534,14 +526,6 @@
   "Մեր փաթեթները": {
     "ru": "Наши пакеты",
     "en": "Our packages"
-  },
-  "Երկու տեսակ, երեք տարբերակ՝ ձեզ հարմար հրավիրատոմսի համար։": {
-    "ru": "Два типа, три варианта — приглашение, подходящее именно вам.",
-    "en": "Two types, three options — find the invitation that suits you."
-  },
-  "Այսուհետ առաջարկում ենք նաև Premium փաթեթներ": {
-    "ru": "Теперь доступны и пакеты Premium",
-    "en": "Premium packages are now available too"
   },
   "Հատուկ ընտրություն՝ ձեր կարևոր օրվա համար": {
     "ru": "Особенный выбор для вашего важного дня",
@@ -799,10 +783,6 @@
     "ru": "Данные о событии, карта и ответы гостей — по одной ссылке",
     "en": "Event details, a map and guest responses in one link"
   },
-  "Standart և Premium փաթեթներ՝ ըստ հաճախորդի ընտրության": {
-    "ru": "Пакеты Standart и Premium на выбор клиента",
-    "en": "Standart and Premium packages to suit your client’s choice"
-  },
   "Ինչպես սկսել համագործակցությունը": {
     "ru": "Как начать сотрудничество",
     "en": "How to get started"
@@ -838,5 +818,21 @@
   "Համագործակցության ձևաչափն ու պայմանները քննարկում ենք անհատապես։ Գրեք մեզ՝ միասին գտնենք ձեզ հարմար տարբերակը։": {
     "ru": "Формат и условия сотрудничества обсуждаем индивидуально. Напишите нам — вместе найдём подходящий вариант.",
     "en": "We discuss the approach and terms of each partnership individually. Message us and we will find the right option together."
+  },
+  "Չորս փաթեթ՝ ընտրեք ձեզ հարմարը։": {
+    "ru": "Четыре пакета — выберите подходящий.",
+    "en": "Four packages — choose the one that suits you."
+  },
+  "Չորս փաթեթ՝ ըստ հաճախորդի ընտրության": {
+    "ru": "Четыре пакета на выбор клиента",
+    "en": "Four packages to suit your client’s choice"
+  },
+  "Միջոցառումներ": {
+    "ru": "Мероприятия",
+    "en": "Events"
+  },
+  "Վերջին զանգ": {
+    "ru": "Последний звонок",
+    "en": "Graduation"
   }
 }

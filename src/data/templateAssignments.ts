@@ -1,5 +1,4 @@
-// Imported from the owner-provided uinvite_templates_001_080.xlsx.
-// Catalogue publication is controlled separately by catalogueImages in templates.ts.
+// January 2027 update, section D. Publication requires both a demo and a catalogue cover.
 import type { TemplateTier } from "./pricing";
 import type { TemplateCategory, TemplateBadge } from "./templates";
 export interface TemplateAssignment {
@@ -8,418 +7,513 @@ export interface TemplateAssignment {
   badges: TemplateBadge[];
   discountTo?: TemplateTier;
   discountUntil?: string;
-  notes?: string;
 }
 export const templateAssignments: Record<string, TemplateAssignment> = {
   "001": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": []
   },
   "002": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "003": {
-    category: "commercial",
-    tier: "premium-plus",
-    badges: [],
+    "category": "new-year",
+    "tier": "plus",
+    "badges": []
   },
   "004": {
-    category: "birthday",
-    tier: "standart-start",
-    badges: [],
+    "category": "birthday",
+    "tier": "start",
+    "badges": []
   },
   "005": {
-    category: "other",
-    tier: "standart-start",
-    badges: [],
+    "category": "other",
+    "tier": "start",
+    "badges": []
   },
   "006": {
-    category: "commercial",
-    tier: "premium-plus",
-    badges: [],
+    "category": "events",
+    "tier": "plus",
+    "badges": []
   },
   "007": {
-    category: "wedding",
-    tier: "standart-classic",
-    badges: [],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": []
   },
   "008": {
-    category: "baptism",
-    tier: "standart-start",
-    badges: [],
+    "category": "baptism",
+    "tier": "start",
+    "badges": []
   },
   "009": {
-    category: "other",
-    tier: "standart-start",
-    badges: [],
+    "category": "other",
+    "tier": "start",
+    "badges": []
   },
   "010": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": []
   },
   "011": {
-    category: "birthday",
-    tier: "standart-classic",
-    badges: [],
+    "category": "birthday",
+    "tier": "plus",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "start",
+    "discountUntil": "2027-02-15"
   },
   "012": {
-    category: "commercial",
-    tier: "standart-plus",
-    badges: [],
+    "category": "events",
+    "tier": "premium",
+    "badges": []
   },
   "013": {
-    category: "baptism",
-    tier: "standart-classic",
-    badges: [],
+    "category": "baptism",
+    "tier": "plus",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "start",
+    "discountUntil": "2027-02-15"
   },
   "014": {
-    category: "wedding",
-    tier: "standart-classic",
-    badges: ["discount", "gift-music"],
-    discountTo: "standart-start",
-    discountUntil: "2026-12-31",
+    "category": "wedding",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "015": {
-    category: "other",
-    tier: "standart-classic",
-    badges: [],
+    "category": "other",
+    "tier": "plus",
+    "badges": []
   },
   "016": {
-    category: "birthday",
-    tier: "standart-plus",
-    badges: [],
+    "category": "birthday",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "017": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": []
   },
   "018": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: [],
+    "category": "baptism",
+    "tier": "plus",
+    "badges": []
   },
   "019": {
-    category: "birthday",
-    tier: "standart-plus",
-    badges: [],
+    "category": "birthday",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "020": {
-    category: "commercial",
-    tier: "standart-plus",
-    badges: [],
+    "category": "events",
+    "tier": "premium",
+    "badges": []
   },
   "021": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "022": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "birthday",
+    "tier": "premium",
+    "badges": []
   },
   "023": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "other",
+    "tier": "plus",
+    "badges": []
   },
   "024": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: [],
+    "category": "baptism",
+    "tier": "premium",
+    "badges": []
   },
   "025": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "last-bell",
+    "tier": "plus",
+    "badges": []
   },
   "026": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "last-bell",
+    "tier": "plus",
+    "badges": []
   },
   "027": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "028": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "premium-plus",
+    "badges": []
   },
   "029": {
-    category: "commercial",
-    tier: "standart-plus",
-    badges: [],
+    "category": "events",
+    "tier": "premium",
+    "badges": []
   },
   "030": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: [],
+    "category": "baptism",
+    "tier": "premium",
+    "badges": []
   },
   "031": {
-    category: "commercial",
-    tier: "standart-plus",
-    badges: [],
+    "category": "events",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "032": {
-    category: "wedding",
-    tier: "standart-classic",
-    badges: [],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "start",
+    "discountUntil": "2027-02-15"
   },
   "033": {
-    category: "birthday",
-    tier: "standart-start",
-    badges: [],
+    "category": "birthday",
+    "tier": "start",
+    "badges": []
   },
   "034": {
-    category: "wedding",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "wedding",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "035": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: ["top"],
+    "category": "wedding",
+    "tier": "premium",
+    "badges": [
+      "discount",
+      "top"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "036": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: ["top"],
+    "category": "wedding",
+    "tier": "premium-plus",
+    "badges": [
+      "top"
+    ]
   },
   "037": {
-    category: "baptism",
-    tier: "standart-classic",
-    badges: [],
+    "category": "baptism",
+    "tier": "plus",
+    "badges": []
   },
   "038": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "premium-plus",
+    "badges": []
   },
   "039": {
-    category: "birthday",
-    tier: "standart-classic",
-    badges: [],
+    "category": "birthday",
+    "tier": "plus",
+    "badges": []
   },
   "040": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "last-bell",
+    "tier": "premium",
+    "badges": []
   },
   "041": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "042": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "043": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "044": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "045": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "046": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "047": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "048": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "049": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "050": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "051": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "052": {
-    category: "childrens",
-    tier: "standart-start",
-    badges: ["gift-music"],
+    "category": "childrens",
+    "tier": "start",
+    "badges": [
+      "gift-music"
+    ]
   },
   "053": {
-    category: "birthday",
-    tier: "standart-classic",
-    badges: ["discount"],
-    notes: "from classic to start till 31.12.2026",
-    discountTo: "standart-start",
-    discountUntil: "2026-12-31",
+    "category": "birthday",
+    "tier": "plus",
+    "badges": []
   },
   "054": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: ["new"],
+    "category": "wedding",
+    "tier": "premium-plus",
+    "badges": []
   },
   "055": {
-    category: "wedding",
-    tier: "standart-start",
-    badges: ["top"],
+    "category": "wedding",
+    "tier": "plus",
+    "badges": [
+      "top"
+    ]
   },
   "056": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: ["new"],
-    notes: "from Plus to classic till 31.12.2026",
-    discountTo: "standart-classic",
-    discountUntil: "2026-12-31",
+    "category": "wedding",
+    "tier": "premium",
+    "badges": []
   },
   "057": {
-    category: "wedding",
-    tier: "standart-plus",
-    badges: [],
+    "category": "wedding",
+    "tier": "premium",
+    "badges": []
   },
   "058": {
-    category: "birthday",
-    tier: "standart-classic",
-    badges: ["discount"],
-    discountTo: "standart-start",
-    discountUntil: "2026-12-31",
+    "category": "birthday",
+    "tier": "plus",
+    "badges": []
   },
   "059": {
-    category: "engagement",
-    tier: "standart-classic",
-    badges: ["discount"],
-    notes: "from classic to start till 31.12.2026",
-    discountTo: "standart-start",
-    discountUntil: "2026-12-31",
+    "category": "engagement",
+    "tier": "plus",
+    "badges": []
   },
   "060": {
-    category: "engagement",
-    tier: "standart-classic",
-    badges: ["top"],
+    "category": "engagement",
+    "tier": "plus",
+    "badges": [
+      "discount",
+      "top"
+    ],
+    "discountTo": "start",
+    "discountUntil": "2027-02-15"
   },
   "061": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: ["discount"],
-    notes: "from Plus to classic till 31.12.2026",
-    discountTo: "standart-classic",
-    discountUntil: "2026-12-31",
+    "category": "baptism",
+    "tier": "premium",
+    "badges": []
   },
   "062": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: ["discount"],
-    notes: "from Plus to classic till 31.12.2026",
-    discountTo: "standart-classic",
-    discountUntil: "2026-12-31",
+    "category": "baptism",
+    "tier": "premium",
+    "badges": []
   },
   "063": {
-    category: "baptism",
-    tier: "standart-plus",
-    badges: ["new"],
+    "category": "baptism",
+    "tier": "premium",
+    "badges": [
+      "discount"
+    ],
+    "discountTo": "plus",
+    "discountUntil": "2027-02-15"
   },
   "064": {
-    category: "birthday",
-    tier: "premium-start",
-    badges: ["new"],
+    "category": "birthday",
+    "tier": "premium-plus",
+    "badges": [
+      "discount",
+      "top"
+    ],
+    "discountTo": "premium",
+    "discountUntil": "2027-02-15"
   },
   "065": {
-    category: "new-year",
-    tier: "standart-classic",
-    badges: ["new"],
+    "category": "new-year",
+    "tier": "plus",
+    "badges": []
   },
   "066": {
-    category: "new-year",
-    tier: "standart-classic",
-    badges: ["top"],
+    "category": "new-year",
+    "tier": "plus",
+    "badges": []
   },
   "067": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "new-year",
+    "tier": "premium",
+    "badges": []
   },
   "068": {
-    category: "other",
-    tier: "premium-plus",
-    badges: ["top"],
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
   },
   "069": {
-    category: "other",
-    tier: "premium-classic",
-    badges: ["new"],
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
   },
   "070": {
-    category: "other",
-    tier: "premium-plus",
-    badges: ["new"],
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
   },
   "071": {
-    category: "other",
-    tier: "premium-plus",
-    badges: ["top"],
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
   },
   "072": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "new-year",
+    "tier": "premium",
+    "badges": []
   },
   "073": {
-    category: "other",
-    tier: "premium-plus",
-    badges: ["discount"],
-    discountTo: "standart-plus",
-    discountUntil: "2026-12-31",
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
   },
   "074": {
-    category: "other",
-    tier: "standart-plus",
-    badges: [],
+    "category": "new-year",
+    "tier": "premium",
+    "badges": []
   },
   "075": {
-    category: "other",
-    tier: "standart-plus",
-    badges: ["new"],
+    "category": "new-year",
+    "tier": "premium",
+    "badges": []
   },
   "076": {
-    category: "other",
-    tier: "premium-start",
-    badges: [],
+    "category": "new-year",
+    "tier": "premium-plus",
+    "badges": []
+  },
+  "077": {
+    "category": "wedding",
+    "tier": "plus",
+    "badges": [
+      "new"
+    ]
+  },
+  "078": {
+    "category": "wedding",
+    "tier": "plus",
+    "badges": [
+      "new"
+    ]
   },
   "079": {
-    category: "baptism",
-    tier: "standart-start",
-    badges: ["top"],
+    "category": "baptism",
+    "tier": "plus",
+    "badges": [
+      "top"
+    ]
   },
   "080": {
-    category: "birthday",
-    tier: "standart-start",
-    badges: [],
+    "category": "birthday",
+    "tier": "plus",
+    "badges": [
+      "new"
+    ]
   },
+  "081": {
+    "category": "last-bell",
+    "tier": "premium-plus",
+    "badges": [
+      "new"
+    ]
+  },
+  "082": {
+    "category": "last-bell",
+    "tier": "premium-plus",
+    "badges": [
+      "new"
+    ]
+  }
 };

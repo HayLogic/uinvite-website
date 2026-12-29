@@ -1,3 +1,4 @@
+import { packagePriceAnswer } from "@/data/pricing";
 import messages from "./messages.json";
 import type { Language } from "./languages";
 const dictionary: Record<string, { ru: string; en: string }> = messages;
@@ -11,7 +12,6 @@ export function translate<T>(value: T, language: Language): T {
     const preview = key.match(/^(.+) հրավիրատոմսի նախադիտում՝ #(\d+)$/);
     const view = key.match(/^Դիտել թեմփլեյթ #(\d+)$/);
     const template = key.match(/^Թեմփլեյթ #(\d+)$/);
-    const prices = key.match(/^Standart փաթեթները՝ (.+)։ Premium փաթեթները՝ (.+)։$/);
     if (preview)
       result =
         language === "ru"
@@ -21,10 +21,7 @@ export function translate<T>(value: T, language: Language): T {
       result = language === "ru" ? `Смотреть шаблон №${view[1]}` : `View template #${view[1]}`;
     if (template)
       result = language === "ru" ? `Шаблон №${template[1]}` : `Template #${template[1]}`;
-    if (prices) {
-      const and = language === "ru" ? " и " : " and ";
-      result = `Standart: ${prices[1].replace(" և ", and)}. Premium: ${prices[2].replace(" և ", and)}.`;
-    }
+    if (key === packagePriceAnswer()) result = packagePriceAnswer(language);
   }
   if (result === undefined) return value;
   return (value.match(/^\s*/)?.[0] + result + value.match(/\s*$/)?.[0]) as T;
